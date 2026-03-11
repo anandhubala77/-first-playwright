@@ -1,0 +1,17 @@
+npx playwright test // used to run playwrigth test
+
+
+
+goto nis used for going to some url
+
+textContent is used for seclecting the textContent
+
+  await expect(page).toHaveTitle("Google")  eg  ;used for checking this matches exacty title of the page 
+
+  toHaveTitle() is an assertion checking the title  
+
+
+  expect is a timeout for  checks like matching with our values 
+    
+    
+      //Auto-retrying assertions like expect(locator).toHaveText() 

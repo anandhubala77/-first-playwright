@@ -14,9 +14,9 @@ import { defineConfig, devices } from '@playwright/test';
  */
 export default defineConfig({
   testDir: './tests',
-   timeout: 5*5000, // every step 
+   timeout: 8*5000, // every step 
    expect:{
-    timeout: 3*5000, // assertion timeout
+    timeout: 5000, // assertion timeout
    },
    reporter:'html', // give html report after execution of test cases
   
@@ -24,7 +24,7 @@ export default defineConfig({
 
   use: {
     browserName:'chromium',
-    headless:true, // to see the browser while execution
+    headless:false, // to see the browser while execution
     
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */

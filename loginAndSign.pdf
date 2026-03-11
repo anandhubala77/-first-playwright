@@ -1,0 +1,42 @@
+
+11/03/2026
+
+valid login and sign in 
+---------------------------
+
+15...how to work with locators which ectract multiple web elements 10:57
+
+how to erased already entered data from text box
+
+2 ways 
+
+type
+fill
+
+these two methods uswed to enter data 
+
+fill method  
+
+creatre one locator 
+
+////////    const userName=page .locator('#username')
+
+
+await userName.fill("")  // it wipes the existing data from the textbox
+
+
+
+await page.locator(".card-title a").nth(0).textContent()
+
+imagine some scenario we have class and inside that we have 4 anchor tags inside that we have some title of the product
+if we want to select text  we using this  nth() method to get that
+
+
+**if i want  to select the all the product text 
+
+eg: const cardTitles=page.locator(".card-body a) 
+
+
+const alltitles = await cardTitles.allTextContents()--- it will return all elements in array but there is problem beacuse 
+
+with out using the above methods that nth() method this textContentmethod will return empty []
