@@ -40,3 +40,11 @@ eg: const cardTitles=page.locator(".card-body a)
 const alltitles = await cardTitles.allTextContents()--- it will return all elements in array but there is problem beacuse 
 
 with out using the above methods that nth() method this textContentmethod will return empty []
+
+
+
+
+akb1@gmail.com
+Akb@123456
+
+akb2gmail.com
